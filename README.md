@@ -278,8 +278,6 @@ src/
 dev/                    # Codeigniter4 test case project that loads the library from ../src (see dev/README.md)
 ```
 
-The PHPUnit tests in `dev/` are run by the GitHub Actions workflow `.github/workflows/test-phpunit.yml`.
-
 ## License
 
 `composer.json` declares the MIT License.
